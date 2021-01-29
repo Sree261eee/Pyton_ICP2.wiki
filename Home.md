@@ -22,6 +22,10 @@ Above explains about problem 3, explains about word count in a file. There are t
 
 
 
+here is youtube link:
+https://youtu.be/8sbW2PZr6jk
+
+
 
 
 
